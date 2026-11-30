@@ -2,6 +2,7 @@
 __pycache__/
 .pytest_cache/
 .env.*
+!.env.example
 .env
 .streamlit/secrets.toml
 data/searches/
